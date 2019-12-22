@@ -1,5 +1,3 @@
-# How to editing subtitles with waveform
-
 The first thing you need when you want to use the waveform is a source. GStreamer is employed by subtitle editor for the multimedia. It's an advantage compared to the other software because it supports several format.
 
 You can open directly a video for create a waveform or any file which is a media like ogg, wav... So when you open a file, the video player is automatically connected with it.
